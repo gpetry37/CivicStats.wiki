@@ -2,15 +2,6 @@
 
 #### A tool for users to visualize statistics on sustainability in their area.
 
-| Name	            | TCNJ Email        | GitHub ID  | 
-| ----------------- | ----------------- | ---------- |
-| Gordon Petry	    | petryg2@tcnj.edu	| gpetry37	 |
-| Michael Williams	| willim48@tcnj.edu	| mikeacycle |
-| Jason Kantner	    | kantnej2@tcnj.edu	| jmkantner9 |
-| Casey Lishko	    | lishkom1@tcnj.edu	| WaterCasey |
-| Yanaja Joyner	    | Joynery1@tcnj.edu	| YanajaJ	   |
-| Len La Rocca	    | Laroccl2@tcnj.edu	|	           |
-
 ## Documents
 
 #### Stage I - Team Formation
